@@ -1,6 +1,8 @@
 # For Use
 * Windows 11
 * Windows 10
+* Xbox One
+* Xbox Series X|S
 
 # For Development
 * Visual Studio 2017
