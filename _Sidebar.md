@@ -5,7 +5,7 @@
 * Xbox Series X|S
 
 # For Development
-* Visual Studio 2017
+* Visual Studio 2019
 
 # Related Projects
 
